@@ -14,17 +14,6 @@ your running app. Here's the simplest flow I know that fixes that, for a repo
 
 This diagram will evolve, so please send feedback.
 
-## Image vs container
-
-An image is a read-only template: a manifest plus layers, addressed by a digest
-(`sha256:…`). A tag like `a1b2c3` only points at a digest. A container is a
-running instance of an image, and on EKS your Pods run them.
-
-Your image bakes in the base image's layers at `docker build`, so a patched base
-only reaches production when you rebuild. For an app with a Dockerfile, you
-don't need [EC2 Image Builder](https://docs.aws.amazon.com/imagebuilder/latest/userguide/what-is-image-builder.html)
-for that.
-
 ## 1. Dependabot spots the new base image
 
 Pin the base image by digest:
