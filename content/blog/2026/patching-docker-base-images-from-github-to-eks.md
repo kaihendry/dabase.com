@@ -10,9 +10,9 @@ your running app. Here's the simplest flow I know that fixes that, for a repo
 `acme/example` deployed to Amazon EKS.
 
 ![Base image update to EKS: AWS republishes amazonlinux:2023 with a new digest, Dependabot opens a pull request, merging to main runs GitHub Actions, which builds, pushes to a private ECR repo and bumps the EKS Deployment, whose worker nodes pull the image to run Pods](/blog/2026/github-ecr-eks-base-image-flow.png)
-*[Edit this diagram on Excalidraw](https://app.excalidraw.com/s/cQESkNUilU/2qWKM9cZM0E)*
+*[Excalidraw source](/blog/2026/github-ecr-eks-base-image-flow.excalidraw): open it at [excalidraw.com](https://excalidraw.com/)*
 
-This diagram will evolve, so please send feedback.
+This diagram will evolve, so please send feedback, or a pull request with your changes.
 
 ## 1. Dependabot spots the new base image
 
