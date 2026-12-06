@@ -79,5 +79,28 @@ One bug was worth the testing: setting the logger's clock with the "UTC" flag
 the newer vendor software uses pushed every timestamp a year into the future,
 because that bit overflows into the year field of the records.
 
+## What we could have done better
+
+Windows wasn't needed. The vendor's *files* were essential: the command format,
+the 600 baud wake-up and the °C calibration table all came from reading them.
+Actually *running* the software, under Wine and then in a Windows VM, only
+confirmed what we already knew. Worse, when that failed too, Claude concluded
+the logger was broken. The real problem was the short listening window after
+plug-in, and a replug moments before testing would probably have skipped steps
+3 and 4 entirely.
+
+If I wrote it up as a skill for the next silent USB gadget, it would be:
+
+1. **Power-cycle first.** Unplug, start the capture or script, then plug in and
+   talk straight away. It's the cheapest experiment there is.
+2. **Read before you run.** Unpack the vendor installer and read its code for
+   commands, baud rates and wake-up sequences before booting another OS.
+3. **Capture whatever does work.** If anything gets a reply, record the traffic
+   with usbmon and keep the raw bytes.
+4. **Don't call it broken** until a fresh battery *and* a timed replug have
+   both failed.
+5. **Keep the raw dump.** Decode from a saved `.bin`, so a parser bug never
+   costs you data.
+
 As far as I can tell, nobody had published this protocol before. If you have a
 MicroLite gathering dust, I'd love to hear whether it works for you.
