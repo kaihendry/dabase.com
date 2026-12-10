@@ -21,7 +21,7 @@ Kai Hendry is team CDK, and Vincent De Smet is to blame. Vincent argues that CDK
 
 The other theme is AWS CDK without CloudFormation. Platform teams already run Terraform for Datadog, Cloudflare and Databricks, while application teams want AWS CDK's high-level constructs. Vincent's bridge synthesises CDK apps to Terraform instead of CloudFormation, using Cloud Control and the AWSCC provider plus a polyfill for CloudFormation's functions. It passes `terraform validate` on 1,344 of AWS CDK's integration tests, and Vincent credits Fable with making it feasible because the work verifies itself. Kai will be amazed if it works.
 
-Along the way: Kiro Crew, Kai's surprise at how well Qwen runs locally, sharing AI with the family, ChatGPT's Dot picking up what Vincent's Hermes agent reviewed, HashiCorp's leaked provider-signing key, and Vincent's Singapore workshop rebuilt in WebAssembly. Recorded on 9 December 2026.
+Along the way: Kiro Crew, Kai's surprise at [how well Qwen runs locally](https://www.youtube.com/watch?v=r_yhs62P_fk), sharing AI with the family, ChatGPT's Dot picking up what Vincent's Hermes agent reviewed, HashiCorp's leaked provider-signing key, and Vincent's Singapore workshop rebuilt in WebAssembly. Recorded on 9 December 2026.
 
 ## Chapters
 
@@ -52,6 +52,7 @@ Along the way: Kiro Crew, Kai's surprise at how well Qwen runs locally, sharing 
 - [CDK Nag](https://github.com/cdklabs/cdk-nag), [@cdklabs/cdk-validator-cfnguard](https://github.com/cdklabs/cdk-validator-cfnguard) and [@aws/cloudformation-validate](https://github.com/aws-cloudformation/cloudformation-validate)
 - CDK [Mixins](https://docs.aws.amazon.com/cdk/v2/guide/mixins.html) and [Aspects](https://docs.aws.amazon.com/cdk/v2/guide/aspects.html)
 - AWS Skill Builder's [re:Invent 2026 launch announcements learning plan](https://skillbuilder.aws/learning-plan/UDRMNAN4C1/aws-reinvent-2026-launch-announcements-learning-plan/Z7S3CDGB17)
+- Kai's video, [Qwen4-35B on a 48 GB MacBook Pro is FINALLY usable](https://www.youtube.com/watch?v=r_yhs62P_fk)
 - [CDK Terrain](https://cdktn.io/) and [TerraConstructs](https://terraconstructs.dev/)
 - The [Terraform AWSCC provider](https://registry.terraform.io/providers/hashicorp/awscc/latest) and the [AWS Cloud Control API](https://aws.amazon.com/cloudcontrolapi/)
 - The [AWS emulator](https://github.com/aws/aws-emulator)
